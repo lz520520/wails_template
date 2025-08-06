@@ -1,0 +1,13 @@
+build/bin
+
+.idea
+
+debug
+log
+tmpout
+out
+
+# 文档
+README.pdf
+release
+
